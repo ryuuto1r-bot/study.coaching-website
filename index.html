@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【X用】宿題代行サービス・インフォグラフィック</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans JP', sans-serif;
+            background-color: #1a1a2e;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 350px;
+            max-height: 450px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px;
+            }
+        }
+        .text-glow {
+            text-shadow: 0 0 8px #00F0FF, 0 0 10px #00F0FF, 0 0 12px #00F0FF;
+        }
+        .card {
+            background-color: #16213E;
+            border: 1px solid #0F3460;
+        }
+        .clickable-card {
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .clickable-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 240, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="text-white">
+
+    <header class="text-center py-16 px-4" style="background: radial-gradient(circle, #16213E 0%, #1a1a2e 100%);">
+        <h1 class="text-4xl md:text-6xl font-black mb-4 text-glow animate-pulse">【締切前夜の救世主】</h1>
+        <p class="max-w-2xl mx-auto text-gray-300">読書感想文、レポート、その他。あらゆる文章作成、引き受けます。</p>
+    </header>
+
+    <main class="max-w-7xl mx-auto p-4 md:p-8">
+
+        <section id="problem" class="my-16">
+            <div class="card rounded-lg shadow-lg p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-center text-[#00F0FF] mb-2">その絶望、データが証明している。</h2>
+                <p class="text-center text-gray-400 mb-8">夏休みの終わりが近づくにつれ、「絶望レベル」は指数関数的に上昇する。</p>
+                <div class="chart-container">
+                    <canvas id="panicChart"></canvas>
+                </div>
+                <p class="text-center text-gray-500 mt-4">これは、あなただけの問題ではない。毎年繰り返される、夏の終わりの風物詩だ。</p>
+            </div>
+        </section>
+
+        <section id="solution" class="my-16">
+            <div class="text-center">
+                <h2 class="text-3xl font-bold text-center text-[#00F0FF] mb-8">我々は、３つの解決策を提示する。</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="card rounded-lg p-6 text-center transform hover:scale-105 transition-transform">
+                        <div class="text-6xl mb-4">⚡</div>
+                        <h3 class="text-2xl font-bold text-[#FFB800] mb-2">SPEED</h3>
+                        <p class="text-gray-300">最短即日納品。あなたの絶望的な状況を、光の速さで解決する。</p>
+                    </div>
+                    <div class="card rounded-lg p-6 text-center transform hover:scale-105 transition-transform">
+                        <div class="text-6xl mb-4">🤖</div>
+                        <h3 class="text-2xl font-bold text-[#FFB800] mb-2">QUALITY</h3>
+                        <p class="text-gray-300">AIが生成した凡庸な文章ではない。人間が監修した、高品質な成果物を約束する。</p>
+                    </div>
+                    <div class="card rounded-lg p-6 text-center transform hover:scale-105 transition-transform">
+                        <div class="text-6xl mb-4">🤫</div>
+                        <h3 class="text-2xl font-bold text-[#FFB800] mb-2">CONFIDENTIALITY</h3>
+                        <p class="text-gray-300">依頼の事実、依頼内容、すべてが極秘事項。あなたのプライバシーは完全に保護される。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="my-16">
+            <div class="card rounded-lg shadow-lg p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-center text-[#00F0FF] mb-8">取引価格一覧</h2>
+                <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto text-center">
+                    <a href="mailto:gemini.coaching.r04@gmail.com?subject=【X依頼】読書感想文/作文について" class="block border border-[#8A2BE2] rounded-lg p-6 clickable-card">
+                        <h3 class="text-xl font-bold text-[#FFB800]">読書感想文 / 作文</h3>
+                        <p class="text-4xl font-bold my-4">1,250円<span class="text-lg font-normal">〜</span></p>
+                        <p class="text-gray-400">400字〜2000字まで対応。書籍のジャンル不問。</p>
+                    </a>
+                    <a href="mailto:gemini.coaching.r04@gmail.com?subject=【X依頼】自由研究レポートについて" class="block border-2 border-[#FF4B4B] rounded-lg p-6 relative clickable-card">
+                        <p class="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#FF4B4B] text-white font-bold py-1 px-4 rounded-full">RECOMMEND</p>
+                        <h3 class="text-xl font-bold text-[#FFB800]">自由研究レポート</h3>
+                        <p class="text-4xl font-bold my-4">1,500円<span class="text-lg font-normal">〜</span></p>
+                        <p class="text-gray-400">テーマに沿った構成、考察まで。面倒な文章化をすべて代行。</p>
+                    </a>
+                    <a href="mailto:gemini.coaching.r04@gmail.com?subject=【X依頼】その他宿題について" class="block border border-[#8A2BE2] rounded-lg p-6 clickable-card">
+                        <h3 class="text-xl font-bold text-[#FFB800]">その他 / 応相談</h3>
+                        <p class="text-4xl font-bold my-4">???円</p>
+                        <p class="text-gray-400">探究活動、小論文、その他特殊な依頼はDMにて。</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="process" class="my-16">
+            <div class="text-center">
+                <h2 class="text-3xl font-bold text-center text-[#00F0FF] mb-8">取引手順</h2>
+                <div class="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-8">
+                    <div class="card rounded-lg p-6 w-full md:w-64 text-center">
+                        <p class="text-5xl font-black text-[#8A2BE2] mb-2">1</p>
+                        <h3 class="text-xl font-bold">メールにて依頼</h3>
+                        <p class="text-gray-400">「〇〇代行希望」とだけ送れば、こちらから詳細を尋ねる。</p>
+                    </div>
+                    <div class="text-2xl font-bold text-[#00F0FF] transform rotate-90 md:rotate-0">→</div>
+                    <div class="card rounded-lg p-6 w-full md:w-64 text-center">
+                        <p class="text-5xl font-black text-[#8A2BE2] mb-2">2</p>
+                        <h3 class="text-xl font-bold">見積・合意</h3>
+                        <p class="text-gray-400">内容と納期から価格を提示。合意が取れ次第、作業開始。</p>
+                    </div>
+                    <div class="text-2xl font-bold text-[#00F0FF] transform rotate-90 md:rotate-0">→</div>
+                    <div class="card rounded-lg p-6 w-full md:w-64 text-center">
+                        <p class="text-5xl font-black text-[#8A2BE2] mb-2">3</p>
+                        <h3 class="text-xl font-bold">成果物納品</h3>
+                        <p class="text-gray-400">指定の方法で成果物を納品。取引の痕跡は残さない。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="results" class="my-16">
+            <div class="card rounded-lg shadow-lg p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-center text-[#00F0FF] mb-8">取引後の未来</h2>
+                 <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div class="chart-container">
+                        <canvas id="satisfactionChart"></canvas>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-4">依頼者の満足度</h3>
+                        <p class="text-gray-300">我々のサービスを利用した依頼者の98%が「満足」と回答。そのうち75%は「リピートしたい」あるいは「友人に勧めたい」と考えている。これは、単なる代行ではない、品質の証だ。</p>
+                        <p class="text-gray-500 mt-4">※データは過去の取引実績に基づく匿名アンケート結果</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center py-16 px-4" style="background: radial-gradient(circle, #16213E 0%, #1a1a2e 100%);">
+        <h2 class="text-4xl font-bold text-glow mb-8">覚悟は、できたか？</h2>
+        <a href="mailto:gemini.coaching.r04@gmail.com?subject=【X依頼】宿題代行の相談" class="bg-gradient-to-r from-[#FF4B4B] to-[#FFB800] text-black font-bold py-4 px-10 rounded-full text-xl hover:opacity-80 transition-opacity shadow-lg">
+            メールで依頼する
+        </a>
+        <p class="text-gray-500 mt-8">これは最後のチャンスだ。行動する者にのみ、救いは訪れる。</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const wrapLabel = (label, maxWidth) => {
+                const words = label.split(' ');
+                const lines = [];
+                let currentLine = '';
+                for (const word of words) {
+                    if ((currentLine + word).length > maxWidth) {
+                        lines.push(currentLine.trim());
+                        currentLine = '';
+                    }
+                    currentLine += word + ' ';
+                }
+                lines.push(currentLine.trim());
+                return lines;
+            };
+            
+            const tooltipTitleCallback = (tooltipItems) => {
+                const item = tooltipItems[0];
+                let label = item.chart.data.labels[item.dataIndex];
+                if (Array.isArray(label)) {
+                    return label.join(' ');
+                } else {
+                    return label;
+                }
+            };
+
+            const commonTooltipConfig = {
+                plugins: {
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        },
+                        backgroundColor: 'rgba(22, 33, 62, 0.9)',
+                        titleFont: { size: 16 },
+                        bodyFont: { size: 14 },
+                        padding: 12
+                    },
+                    legend: {
+                        labels: {
+                            color: '#ffffff'
+                        }
+                    }
+                }
+            };
+            
+            const cyberPunkPalette = ['#FF4B4B', '#FFB800', '#00F0FF', '#8A2BE2'];
+
+            const panicCtx = document.getElementById('panicChart').getContext('2d');
+            new Chart(panicCtx, {
+                type: 'line',
+                data: {
+                    labels: ['残り30日', '残り20日', '残り10日', '残り5日', '残り3日', '残り1日', '締切当日'],
+                    datasets: [{
+                        label: '絶望レベル',
+                        data: [5, 10, 25, 50, 80, 95, 100],
+                        borderColor: cyberPunkPalette[0],
+                        backgroundColor: 'rgba(255, 75, 75, 0.2)',
+                        fill: true,
+                        tension: 0.4,
+                        pointBackgroundColor: cyberPunkPalette[0],
+                        pointRadius: 5,
+                        pointHoverRadius: 8
+                    }]
+                },
+                options: {
+                    ...commonTooltipConfig,
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: {
+                            ticks: { color: '#ffffff' },
+                            grid: { color: 'rgba(255, 255, 255, 0.1)' }
+                        },
+                        y: {
+                            beginAtZero: true,
+                            max: 100,
+                            ticks: { color: '#ffffff' },
+                            grid: { color: 'rgba(255, 255, 255, 0.1)' },
+                            title: {
+                                display: true,
+                                text: '絶望レベル (%)',
+                                color: '#ffffff'
+                            }
+                        }
+                    },
+                    plugins: {
+                       ...commonTooltipConfig.plugins,
+                        title: {
+                            display: false
+                        }
+                    }
+                }
+            });
+
+            const satisfactionCtx = document.getElementById('satisfactionChart').getContext('2d');
+            new Chart(satisfactionCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['満足', 'やや満足', '不満'],
+                    datasets: [{
+                        label: '依頼者満足度',
+                        data: [90, 8, 2],
+                        backgroundColor: [cyberPunkPalette[2], cyberPunkPalette[3], cyberPunkPalette[0]],
+                        borderColor: '#1a1a2e',
+                        borderWidth: 4,
+                        hoverOffset: 8
+                    }]
+                },
+                options: {
+                    ...commonTooltipConfig,
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        ...commonTooltipConfig.plugins,
+                        legend: {
+                            position: 'bottom',
+                        },
+                        title: {
+                            display: true,
+                            text: '依頼者満足度',
+                            color: '#ffffff',
+                            font: { size: 18 }
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
